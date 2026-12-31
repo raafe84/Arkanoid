@@ -1,6 +1,21 @@
 {
-  "format": 1,
-  "name": "Arkanoid — test",
-  "discoverable": false,
-  "apps": []
+    "format":  1,
+    "name":  "Arkanoid — test",
+    "discoverable":  false,
+    "apps":  [
+                 {
+                     "name":  "Arkanoid",
+                     "version":  "0.1.0-test",
+                     "summary":  "Original brick-breaking game; locked vehicle startup test pending verified parked-state service.",
+                     "author":  "Arkanoid project",
+                     "ihu":  [
+                                 "3.2"
+                             ],
+                     "id":  "0x000000F5",
+                     "versionCode":  10,
+                     "url":  "packages/0x000000F5-0.1.0-test.zip",
+                     "size":  43891,
+                     "sha256":  "5fd7a5a0cb27a01bde5ee1e88707f7b8487dcf9d6d6a30cff9a5ef33ddc38bee"
+                 }
+             ]
 }
