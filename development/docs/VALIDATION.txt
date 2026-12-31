@@ -1,0 +1,9 @@
+Arkanoid 0.1.0-test, source-only candidate.
+Node: 13 engine tests passed.
+Desktop Qt6: initial screen, steering, launch, pause/resume, bounds in four window sizes.
+Native ARM/WinCE7: compiled using Zig 0.15.2 and SDK 26c9a58; static PE verification passed.
+No unit test of the parked-state gate was added (user request).
+No runtime tests on IHU or vehicle. No release-ready claim.
+Desktop Qt6 SQL progress: save/load verified with temporary database.
+Package builder completed with synthetic identifiers in a throwaway test,
+archive passed CRC and excluded Desktop.qml. No test package is delivered.
