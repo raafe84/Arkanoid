@@ -1,1 +1,1 @@
-No vehicle package is included. This project has no allocated package/part number or verified parked-state provider. The builder produces only a locked experimental startup package after IDs are provided. Do not deploy before validation.
+No vehicle package is included. Candidate IDs are configured in development/app.conf; see development/docs/ID_CHECK.md. They are not formally allocated or verified on the actual IHU. There is no verified parked-state provider. The builder produces only a locked experimental startup package. Do not deploy before validation.
