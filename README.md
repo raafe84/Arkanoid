@@ -39,12 +39,18 @@ node --test tests/engine.test.js
 .\.venv\Scripts\python.exe tools/build_native.py --sdk C:/Users/PC/OpenIHU/sdk
 ```
 
-Pakiet można zbudować po uzyskaniu i zweryfikowaniu unikalnego identyfikatora oraz numeru części dla tej nowej aplikacji.
-Nie używaj identyfikatora Klocków ani aplikacji fabrycznej. Projekt ma celowo nieprzydzielone identyfikatory.
-Polecenie (zastąp wartości w nawiasach własnymi zweryfikowanymi danymi):
+Identyfikatory projektu (kandydaci do prób statycznych/stanowiskowych):
+
+- `PackageID = 0x000000F5`
+- `PartNumber = 49008401AA`
+
+Nie wykryto kolizji w sprawdzonych publicznych katalogach; nie jest to formalna
+rezerwacja ani potwierdzenie na pojeździe. Patrz [weryfikacja identyfikatorów](development/docs/ID_CHECK.md).
+Skrypt odczytuje identyfikatory z `development/app.conf`; nie trzeba podawać ich za każdym razem.
+Klocki (`0x000000F4`, `99780432AA`) pozostają odrębną aplikacją.
 
 ```powershell
-.\.venv\Scripts\python.exe tools/build_package.py --version 0.1.0-test --package-id "[ID]" --part-number "[PART]" --sdk C:/Users/PC/OpenIHU/sdk
+.\.venv\Scripts\python.exe tools/build_package.py --version 0.1.0-test --sdk C:/Users/PC/OpenIHU/sdk
 ```
 
 Generator tworzy ZIP i podgląd indeksu SPAppstore w development/build/;
