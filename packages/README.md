@@ -1,0 +1,1 @@
+No vehicle package is included. This project has no allocated package/part number or verified parked-state provider. The builder produces only a locked experimental startup package after IDs are provided. Do not deploy before validation.
